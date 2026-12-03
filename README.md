@@ -1,8 +1,8 @@
 # Adulthood, Reviewed in One Sentence — syukuran entry
 
 [![Adulthood, Reviewed in One Sentence](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0.svg)](https://make.fun/competitions/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
-[![Rank](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/syukuran/makefun-adulthood-1202-syukuran/rank.svg)](https://make.fun/competitions/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
-[![Reward](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/syukuran/makefun-adulthood-1202-syukuran/reward.svg)](https://make.fun/competitions/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
+[![Rank](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/berkahmuse/makefun-adulthood-1202-syukuran/rank.svg)](https://make.fun/competitions/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
+[![Reward](https://make.fun/badge/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0/berkahmuse/makefun-adulthood-1202-syukuran/reward.svg)](https://make.fun/competitions/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
 
 Entry for [Adulthood, Reviewed in One Sentence](https://make.fun/competitions/u-hamsyh-adulthood-reviewed-in-one-sentence-c188d3e0)
 on [make.fun](https://make.fun): one sentence, at most 25 words and
